@@ -1,0 +1,17 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / React
+node_modules/
+dist/
+.env
+.env.local
+
+# Ferramentas e Sistema
+.qodo/
+.DS_Store
+Thumbs.db
